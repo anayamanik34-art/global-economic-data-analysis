@@ -35,3 +35,11 @@ The script writes yearly summaries, country trend summaries, and an indicator co
 - `outputs/` — generated files (ignored by Git)
 
 This is a learning exercise, not economic advice or a source for real-world decisions.
+
+## Screenshots and sample output
+
+This is a script-based analysis with no graphical interface. Running it creates yearly summaries, country trend summaries, and an indicator correlation matrix under outputs/.
+
+## Business value
+
+The workflow demonstrates a reproducible way to clean indicator data and compare country-level trends. The included dataset is synthetic and should not be used for real economic decisions.
