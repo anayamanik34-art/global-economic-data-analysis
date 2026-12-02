@@ -43,3 +43,7 @@ This is a script-based analysis with no graphical interface. Running it creates 
 ## Business value
 
 The workflow demonstrates a reproducible way to clean indicator data and compare country-level trends. The included dataset is synthetic and should not be used for real economic decisions.
+
+## Tech stack
+
+Python 3.10+ · pandas · NumPy · CSV.
